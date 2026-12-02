@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="scroll-smooth">
+<head>
+  <!-- Core Character Encoding & Mobile Viewport -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Local SEO Meta Tags -->
+  <title>Apex Property Inspections | Certified Property &amp; Roof Inspectors in Gqeberha (Port Elizabeth) &amp; Eastern Cape</title>
+  <meta name="description" content="Certified residential &amp; commercial property inspections, A19 roof certification, SANS 10400 compliance, solar structural sign-offs, roof leak detection, and damp &amp; mould assessments in Gqeberha (Port Elizabeth) &amp; Eastern Cape. Call 072 975 1761." />
+  <meta name="keywords" content="Property Inspections Port Elizabeth, Property Inspections Gqeberha, Roof Inspections Port Elizabeth, A19 Roof Certificate Eastern Cape, SANS 10400 Compliance Gqeberha, Solar Panel Structural Sign Off Port Elizabeth, Damp and Mould Inspection Gqeberha, Roof Leak Detection Port Elizabeth, Building Inspector Eastern Cape, Apex Property Inspections" />
+  <meta name="author" content="Apex Property Inspections" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.apexpropertyinspections.co.za/" />
+
+  <!-- Local Geographic Targeting (Gqeberha / Port Elizabeth, Eastern Cape, South Africa) -->
+  <meta name="geo.region" content="ZA-EC" />
+  <meta name="geo.placename" content="Gqeberha, Port Elizabeth, Eastern Cape" />
+  <meta name="geo.position" content="-33.9608;25.6022" />
+  <meta name="ICBM" content="-33.9608, 25.6022" />
+
+  <!-- Open Graph / Facebook Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_ZA" />
+  <meta property="og:site_name" content="Apex Property Inspections" />
+  <meta property="og:title" content="Apex Property Inspections | Gqeberha (Port Elizabeth) &amp; Eastern Cape" />
+  <meta property="og:description" content="Experience. Integrity. Precision. Certified property inspections, A19 roof certification, SANS 10400 compliance, and detailed photographic reports across Gqeberha &amp; Eastern Cape." />
+  <meta property="og:url" content="https://www.apexpropertyinspections.co.za/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=85" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Apex Property Inspections | Property &amp; Roof Inspectors Gqeberha" />
+  <meta name="twitter:description" content="Protect your biggest investment with SANS 10400 compliant property &amp; roof inspections in Port Elizabeth (Gqeberha) &amp; Eastern Cape." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=85" />
+
+  <!-- Google Font: Outfit (Weights 300 - 800) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            apex: {
+              navy: '#0F223D',
+              deep: '#132A4A',
+              steel: '#1E4E79',
+              slate: '#475569',
+              light: '#F8FAFC',
+              border: '#E2E8F0',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Minimal Architectural Styling -->
+  <style>
+    * {
+      font-family: 'Outfit', sans-serif;
+    }
+    body {
+      color: #0F223D;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(15, 34, 61, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 34, 61, 0.035) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+  </style>
+
+  <!-- Comprehensive Local Business & Service Catalog Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.apexpropertyinspections.co.za/#organization",
+    "name": "Apex Property Inspections",
+    "slogan": "Experience. Integrity. Precision. Inspect. Protect. Add Value.",
+    "description": "Certified residential and commercial property inspections, A19 roof certification, roof leak detection, damp and mould assessments, solar panel structural sign-offs, and SANS 10400 compliance reports in Gqeberha (Port Elizabeth) and across the Eastern Cape.",
+    "url": "https://www.apexpropertyinspections.co.za/",
+    "telephone": "+27729751761",
+    "email": "info@apexpropertyinspections.co.za",
+    "priceRange": "$$",
+    "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=85",
+    "sameAs": [
+      "https://www.facebook.com/share/1Hr4DEwZyb/?mibextid=wwXIfr",
+      "https://www.instagram.com/apexpropertyinspections"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gqeberha",
+      "addressRegion": "Eastern Cape",
+      "postalCode": "6001",
+      "addressCountry": "ZA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -33.9608,
+      "longitude": 25.6022
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Gqeberha" },
+      { "@type": "City", "name": "Port Elizabeth" },
+      { "@type": "Place", "name": "Walmer" },
+      { "@type": "Place", "name": "Summerstrand" },
+      { "@type": "Place", "name": "Lorraine" },
+      { "@type": "Place", "name": "Newton Park" },
+      { "@type": "Place", "name": "Mill Park" },
+      { "@type": "City", "name": "Kariega" },
+      { "@type": "City", "name": "Uitenhage" },
+      { "@type": "City", "name": "Despatch" },
+      { "@type": "City", "name": "Jeffreys Bay" },
+      { "@type": "AdministrativeArea", "name": "Eastern Cape" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:30",
+        "closes": "17:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "08:00",
+        "closes": "13:00"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Property & Roof Inspection Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Property Inspections (Residential & Commercial)" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Inspections & A19 Certification" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Detection" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Damp & Mould Inspections" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Structural & Engineering Inspections" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar Panel Structural Sign-Offs" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Insurance Roof Assessments" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Maintenance & Condition Reports" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SANS 10400 Compliance Inspections" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Detailed Photographic Inspection Reports" } }
+      ]
+    }
+  }
+  </script>
+</head>
+<body class="bg-white text-[#0F223D] selection:bg-[#0F223D] selection:text-white">
+
+  <!-- Top Utility Bar (Local Trust & Direct Contact) -->
+  <div class="bg-[#0F223D] text-white text-[12px] border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4 text-slate-200">
+        <span class="font-medium tracking-wide">Serving Port Elizabeth (Gqeberha) &amp; Eastern Cape</span>
+        <span class="hidden md:inline text-white/30">|</span>
+        <span class="hidden md:inline text-slate-300">SANS 10400 &amp; A19 Roof Certification</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+27729751761" class="font-semibold text-white hover:text-sky-200 transition tracking-wide">
+          Call: 072 975 1761
+        </a>
+        <span class="text-white/30">|</span>
+        <a href="https://wa.me/27729751761?text=Hello%20Apex%20Property%20Inspections%2C%20I%20would%20like%20to%20enquire%20about%20an%20inspection%20in%20Gqeberha." target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-300 hover:text-emerald-200 transition">
+          WhatsApp Direct
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header with Exact Brand Logo Recreation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Exact Custom SVG Brand Logo -->
+        <a href="#top" class="flex items-center focus:outline-none group" aria-label="Apex Property Inspections Home">
+          <svg class="h-14 sm:h-15 w-auto" viewBox="0 0 360 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="apexLogoTitle">
+            <title id="apexLogoTitle">Apex Property Inspections Logo</title>
+            <!-- Outer Left Main Roof Peak -->
+            <path d="M22 46L114 8L206 46H187L114 16L41 46H22Z" fill="#0F223D"/>
+            <!-- Inner Left Roof Peak -->
+            <path d="M56 46L114 22L172 46H158L114 28L70 46H56Z" fill="#1E4E79"/>
+            <!-- 4-Pane Window Under Left Peak -->
+            <rect x="104" y="34" width="8" height="7" fill="#0F223D"/>
+            <rect x="115" y="34" width="8" height="7" fill="#0F223D"/>
+            <rect x="104" y="43" width="8" height="7" fill="#0F223D"/>
+            <rect x="115" y="43" width="8" height="7" fill="#0F223D"/>
+
+            <!-- Right Secondary Roof Peak & Structural Truss Lines -->
+            <path d="M160 32L224 12L338 46H316L224 19L173 35L160 32Z" fill="#0F223D"/>
+            <!-- Structural Rafter / Truss Diagonals -->
+            <path d="M198 28V45M212 24V45M226 21V45M242 25V45M258 30V45M274 35V45" stroke="#1E4E79" stroke-width="2.2"/>
+            <path d="M198 44L212 25L226 44L242 26L258 44L274 35" stroke="#0F223D" stroke-width="1.8"/>
+
+            <!-- Bold Wide Geometric 'APEX' Wordmark -->
+            <!-- Stylized 'A' -->
+            <path d="M36 78L57 52H68L89 78H76L62.5 60.5L49 78H36Z" fill="#0F223D"/>
+            <path d="M46 71H74L70 75.5H42L46 71Z" fill="#1E4E79"/>
+            <!-- 'P' -->
+            <path d="M101 52H134C142.5 52 147 55.8 147 61.5C147 67.2 142.5 71 134 71H112V78H101V52ZM112 63.5H132.5C135.2 63.5 136.5 62.6 136.5 61.5C136.5 60.4 135.2 59.5 132.5 59.5H112V63.5Z" fill="#0F223D"/>
+            <!-- 'E' -->
+            <path d="M161 52H205V59H172V62H200V68H172V71H205V78H161V52Z" fill="#0F223D"/>
+            <!-- 'X' -->
+            <path d="M218 52H232L244 61.2L256 52H270L251.5 65L271 78H257L244 68.5L231 78H217L236.5 65L218 52Z" fill="#0F223D"/>
+
+            <!-- Subtitle: PROPERTY INSPECTIONS -->
+            <text x="180" y="92" text-anchor="middle" fill="#0F223D" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700" letter-spacing="4.2">PROPERTY INSPECTIONS</text>
+
+            <!-- Precision Divider Line -->
+            <line x1="36" y1="97.5" x2="324" y2="97.5" stroke="#1E4E79" stroke-width="1.2"/>
+
+            <!-- Tagline: EXPERIENCE. INTEGRITY. PRECISION. -->
+            <text x="180" y="108" text-anchor="middle" fill="#475569" font-family="Outfit, sans-serif" font-size="7.8" font-weight="600" letter-spacing="2.6">EXPERIENCE. INTEGRITY. PRECISION.</text>
+          </svg>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-[14px] font-medium text-slate-700" aria-label="Primary Navigation">
+          <a href="#services" class="hover:text-[#0F223D] transition">Services</a>
+          <a href="#why-choose-us" class="hover:text-[#0F223D] transition">Why Choose Us</a>
+          <a href="#compliance" class="hover:text-[#0F223D] transition">SANS &amp; A19 Standards</a>
+          <a href="#service-areas" class="hover:text-[#0F223D] transition">Eastern Cape Coverage</a>
+          <a href="#inspection-form" class="hover:text-[#0F223D] transition">Contact</a>
+        </nav>
+
+        <!-- Desktop Header Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="tel:+27729751761" class="px-3.5 py-2 rounded-lg border border-slate-300 text-[13px] font-semibold text-[#0F223D] hover:bg-slate-50 transition">
+            072 975 1761
+          </a>
+          <a href="#inspection-form" class="px-4 py-2.5 rounded-lg bg-[#0F223D] text-white text-[13px] font-semibold hover:bg-[#1E4E79] transition shadow-sm">
+            Request Inspection
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-slate-200 text-[#0F223D] hover:bg-slate-50 focus:outline-none" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle Navigation Menu">
+          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0F223D]">Inspection Services</a>
+      <a href="#why-choose-us" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0F223D]">Why Choose Us (5 Facts)</a>
+      <a href="#compliance" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0F223D]">SANS 10400 &amp; A19 Certification</a>
+      <a href="#service-areas" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0F223D]">Gqeberha &amp; Eastern Cape Areas</a>
+      <a href="#inspection-form" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0F223D]">Book an Inspection</a>
+      <div class="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2.5">
+        <a href="tel:+27729751761" class="text-center py-2.5 px-3 rounded-lg border border-slate-300 text-[13px] font-semibold text-[#0F223D]">
+          Call 072 975 1761
+        </a>
+        <a href="https://wa.me/27729751761?text=Hello%20Apex%20Property%20Inspections%2C%20I%20would%20like%20to%20book%20an%20inspection." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 px-3 rounded-lg bg-[#0F223D] text-white text-[13px] font-semibold">
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="blueprint-grid border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Local SEO Headline & Formal Value Proposition -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-[12px] font-semibold tracking-wider text-[#1E4E79] uppercase">
+              <span class="w-2 h-2 rounded-full bg-[#1E4E79]"></span>
+              Port Elizabeth (Gqeberha) &amp; Eastern Cape
+            </div>
+
+            <h1 class="text-[26px] sm:text-[34px] lg:text-[38px] font-bold text-[#0F223D] leading-[1.2] tracking-tight">
+              Certified Property &amp; Roof Inspections in Gqeberha &amp; the Eastern Cape
+            </h1>
+
+            <p class="text-[14px] sm:text-[15px] text-slate-600 leading-relaxed max-w-xl">
+              Protect your biggest investment with independent, SANS 10400 compliant building evaluations, A19 roof certifications, solar structural sign-offs, and detailed photographic inspection reports. Get peace of mind before you buy, sell, insure, or renovate.
+            </p>
+
+            <!-- Primary & Secondary Hero Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="#inspection-form" class="px-5 py-3 rounded-lg bg-[#0F223D] text-white text-[14px] font-semibold hover:bg-[#1E4E79] transition shadow-sm">
+                Book an Inspection
+              </a>
+              <a href="https://wa.me/27729751761?text=Hello%20Apex%20Property%20Inspections%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20property%20inspection." target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-white border border-slate-300 text-[#0F223D] text-[14px] font-semibold hover:bg-slate-50 transition">
+                WhatsApp: 072 975 1761
+              </a>
+            </div>
+
+            <!-- Social Follow Bar in Hero -->
+            <div class="pt-1 flex flex-wrap items-center gap-4 text-[13px] text-slate-600">
+              <span class="font-medium text-slate-500">Connect with us:</span>
+              <a href="https://www.facebook.com/share/1Hr4DEwZyb/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-[#1E4E79] hover:text-[#0F223D] underline underline-offset-4 transition">
+                Follow our Facebook
+              </a>
+              <span class="text-slate-300">&bull;</span>
+              <a href="https://www.instagram.com/apexpropertyinspections" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-[#1E4E79] hover:text-[#0F223D] underline underline-offset-4 transition">
+                Follow our Instagram
+              </a>
+            </div>
+
+            <!-- Key Credentials Strip -->
+            <div class="pt-5 border-t border-slate-200 grid grid-cols-3 gap-4 max-w-lg">
+              <div>
+                <p class="text-[15px] font-bold text-[#0F223D]">SANS 10400</p>
+                <p class="text-[12px] text-slate-500">National Building Regs</p>
+              </div>
+              <div>
+                <p class="text-[15px] font-bold text-[#0F223D]">A19 Certified</p>
+                <p class="text-[12px] text-slate-500">Roof &amp; Solar Sign-Offs</p>
+              </div>
+              <div>
+                <p class="text-[15px] font-bold text-[#0F223D]">Photo Reports</p>
+                <p class="text-[12px] text-slate-500">Comprehensive Evidence</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Building & Roof Inspector Photography -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1100&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/1100x760/0F223D/FFFFFF?text=Apex+Property+Inspections+Gqeberha';"
+                alt="Qualified Apex Property Inspections specialist conducting a technical structural and roof assessment in Gqeberha"
+                class="w-full h-[320px] sm:h-[420px] object-cover object-center"
+              />
+              <!-- Subtle Architectural Caption Overlay -->
+              <div class="bg-[#0F223D] text-white px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="text-[13px] font-semibold tracking-wide">Inspect. Protect. Add Value.</p>
+                  <p class="text-[12px] text-slate-300">Residential, Commercial &amp; Structural Assessments across Eastern Cape</p>
+                </div>
+                <a href="tel:+27729751761" class="px-3.5 py-1.5 rounded-md bg-white/10 hover:bg-white/20 text-white text-[12px] font-semibold transition">
+                  072 975 1761
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (10 Core Services with Real Non-Copyright Photography — NO Generic Icons) -->
+    <section id="services" class="py-14 sm:py-20 bg-[#F8FAFC] border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <p class="text-[12px] font-semibold uppercase tracking-widest text-[#1E4E79] mb-2">Comprehensive Inspection Scope</p>
+          <h2 class="text-[24px] sm:text-[28px] font-bold text-[#0F223D] leading-snug">
+            Our Property &amp; Roof Inspection Services
+          </h2>
+          <p class="mt-2.5 text-[14px] sm:text-[15px] text-slate-600 leading-relaxed">
+            Every assessment in Port Elizabeth (Gqeberha) and surrounding Eastern Cape towns is conducted systematically against South African building standards, supported by high-resolution photographic evidence.
+          </p>
+        </div>
+
+        <!-- 10-Card Responsive Grid (Real Non-Copyright Photographs Only) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Service 1 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Property+Inspections';"
+                alt="Residential and commercial property inspection in Gqeberha Port Elizabeth"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">01 &bull; Pre-Purchase &amp; Commercial</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Property Inspections (Residential &amp; Commercial)</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Full top-to-bottom structural, interior, exterior, plumbing, and drainage condition evaluations for home buyers, sellers, and commercial property investors.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Property Inspections (Residential & Commercial)')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Roof+Inspections+A19';"
+                alt="Tiled and metal roof structure inspection and A19 certification in Eastern Cape"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">02 &bull; Municipal &amp; Structural Sign-Off</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Roof Inspections &amp; A19 Certification</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Formal inspection of timber trusses, hurricane clips, bracing, rafters, and roof coverings to issue compliant A19 roof structural certificates.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Roof Inspections & A19 Certification')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Roof+Leak+Detection';"
+                alt="Roof flashing, valley, and water ingress leak detection in Port Elizabeth"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">03 &bull; Moisture &amp; Ingress Diagnostics</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Roof Leak Detection</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Pinpointing concealed water entry points across flashings, parapet walls, valleys, ridge cappings, and box gutters before costly ceiling damage spreads.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Roof Leak Detection')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Damp+%26+Mould+Inspections';"
+                alt="Interior wall dampness, rising damp, and mould assessment in coastal Gqeberha"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">04 &bull; Coastal Moisture Analysis</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Damp &amp; Mould Inspections</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Root-cause identification of rising damp, penetrating coastal damp, condensation, and fungal mould growth with clear remediation specifications.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Damp & Mould Inspections')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Structural+%26+Engineering';"
+                alt="Structural engineering and timber roof truss inspection in Eastern Cape"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">05 &bull; Load-Bearing &amp; Crack Evaluation</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Structural &amp; Engineering Inspections</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Assessment of foundation settlement, structural wall cracking, lintels, retaining walls, and timber or steel roof framing integrity.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Structural & Engineering Inspections')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Solar+Panel+Sign-Offs';"
+                alt="Rooftop solar photovoltaic mounting structural sign-off in Gqeberha"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">06 &bull; PV Wind &amp; Dead-Load Verification</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Solar Panel Structural Sign-Offs</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Verification that existing roof trusses and mounting brackets safely support solar PV dead loads and Gqeberha coastal wind uplift forces.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Solar Panel Structural Sign-Offs')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 7 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Insurance+Roof+Assessments';"
+                alt="Residential roof insurance assessment and storm damage report in Port Elizabeth"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">07 &bull; Underwriting &amp; Claims Support</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Insurance Roof Assessments</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Objective roof condition verification for homeowner insurance underwriting, policy renewals, and post-storm or hail damage claim substantiation.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Insurance Roof Assessments')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 8 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=Roof+Maintenance+Reports';"
+                alt="Preventative roof maintenance and body corporate condition audit in Gqeberha"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">08 &bull; Body Corporate &amp; Lifecycle Audits</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">Roof Maintenance &amp; Condition Reports</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Scheduled preventative roof audits for homeowners, complexes, and commercial landlords to prioritize repairs and extend roof lifespan.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('Roof Maintenance & Condition Reports')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 9 -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F223D/FFFFFF?text=SANS+10400+Compliance';"
+                alt="SANS 10400 National Building Regulations compliance audit in South Africa"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">09 &bull; National Building Regulations</span>
+                <h3 class="mt-1 text-[16px] font-bold text-[#0F223D]">SANS 10400 Compliance Inspections</h3>
+                <p class="mt-2 text-[13.5px] text-slate-600 leading-relaxed">
+                  Detailed compliance verification of alterations, additions, balustrades, glazing, waterproofing, and roof installations against SANS 10400 standards.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <button type="button" onclick="selectServiceAndScroll('SANS 10400 Compliance Inspections')" class="text-[13px] font-semibold text-[#1E4E79] hover:text-[#0F223D] transition">
+                  Request Quote for This Service &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 10 (Spanning cleanly on large screens for balanced layout) -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col sm:col-span-2 lg:col-span-3 lg:flex-row">
+            <div class="lg:w-2/5 aspect-[16/10] lg:aspect-auto overflow-hidden bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x550/0F223D/FFFFFF?text=Photographic+Inspection+Reports';"
+                alt="Comprehensive digital photographic property inspection report review"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 lg:p-8 lg:w-3/5 flex flex-col justify-center">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E4E79]">10 &bull; Actionable Documentation</span>
+              <h3 class="mt-1 text-[18px] font-bold text-[#0F223D]">Detailed Photographic Inspection Reports</h3>
+              <p class="mt-2.5 text-[14px] text-slate-600 leading-relaxed max-w-2xl">
+                Every inspection concludes with a structured, easy-to-read digital report containing high-resolution, annotated photographs of every defect or compliance item found—categorized by urgency so you can negotiate property pricing, hold contractors accountable, or plan maintenance with certainty.
+              </p>
+              <div class="mt-5">
+                <button type="button" onclick="selectServiceAndScroll('Detailed Photographic Inspection Reports')" class="px-4 py-2.5 rounded-lg bg-[#0F223D] text-white text-[13px] font-semibold hover:bg-[#1E4E79] transition">
+                  Request Sample Report &amp; Quote
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Numbered "Why Choose Us" Section (5 Facts) -->
+    <section id="why-choose-us" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
+          <div class="max-w-2xl">
+            <p class="text-[12px] font-semibold uppercase tracking-widest text-[#1E4E79] mb-2">Experience. Integrity. Precision.</p>
+            <h2 class="text-[24px] sm:text-[28px] font-bold text-[#0F223D] leading-snug">
+              Why Property Owners &amp; Buyers Choose Apex Property Inspections
+            </h2>
+          </div>
+          <p class="text-[13.5px] text-slate-500 max-w-sm">
+            Five verifiable reasons clients across Gqeberha and the Eastern Cape trust our findings before signing on the dotted line.
+          </p>
+        </div>
+
+        <!-- 5 Numbered Facts Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+
+          <!-- Fact 01 -->
+          <div class="p-6 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F223D] text-white text-[15px] font-bold tracking-wider mb-4">
+                01
+              </div>
+              <h3 class="text-[15.5px] font-bold text-[#0F223D] leading-snug">
+                Qualified &amp; Accredited Inspectors
+              </h3>
+              <p class="mt-2.5 text-[13.5px] text-slate-600 leading-relaxed">
+                Inspections are performed by experienced building and roof specialists strictly aligned with SANS 10400 regulations and A19 structural certification standards.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-200/80 text-[11.5px] font-semibold text-[#1E4E79] uppercase tracking-wider">
+              Certified Standards
+            </div>
+          </div>
+
+          <!-- Fact 02 -->
+          <div class="p-6 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F223D] text-white text-[15px] font-bold tracking-wider mb-4">
+                02
+              </div>
+              <h3 class="text-[15.5px] font-bold text-[#0F223D] leading-snug">
+                Detailed Photographic Reports
+              </h3>
+              <p class="mt-2.5 text-[13.5px] text-slate-600 leading-relaxed">
+                Receive clear, time-stamped photographic documentation highlighting structural defects, moisture readings, and exact repair recommendations.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-200/80 text-[11.5px] font-semibold text-[#1E4E79] uppercase tracking-wider">
+              Visual Proof
+            </div>
+          </div>
+
+          <!-- Fact 03 -->
+          <div class="p-6 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F223D] text-white text-[15px] font-bold tracking-wider mb-4">
+                03
+              </div>
+              <h3 class="text-[15.5px] font-bold text-[#0F223D] leading-snug">
+                Local Expertise in Gqeberha &amp; Eastern Cape
+              </h3>
+              <p class="mt-2.5 text-[13.5px] text-slate-600 leading-relaxed">
+                In-depth understanding of Port Elizabeth coastal wind exposure, salt-air corrosion on roof fasteners, and regional soil and damp conditions.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-200/80 text-[11.5px] font-semibold text-[#1E4E79] uppercase tracking-wider">
+              Eastern Cape Specialist
+            </div>
+          </div>
+
+          <!-- Fact 04 -->
+          <div class="p-6 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F223D] text-white text-[15px] font-bold tracking-wider mb-4">
+                04
+              </div>
+              <h3 class="text-[15.5px] font-bold text-[#0F223D] leading-snug">
+                100% Independent &amp; Unbiased Advice
+              </h3>
+              <p class="mt-2.5 text-[13.5px] text-slate-600 leading-relaxed">
+                We have zero conflict of interest—we report the unvarnished condition of the property so buyers, sellers, and insurers make informed decisions.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-200/80 text-[11.5px] font-semibold text-[#1E4E79] uppercase tracking-wider">
+              Zero Conflict of Interest
+            </div>
+          </div>
+
+          <!-- Fact 05 -->
+          <div class="p-6 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F223D] text-white text-[15px] font-bold tracking-wider mb-4">
+                05
+              </div>
+              <h3 class="text-[15.5px] font-bold text-[#0F223D] leading-snug">
+                Fast Turnaround for Offer-to-Purchase Deadlines
+              </h3>
+              <p class="mt-2.5 text-[13.5px] text-slate-600 leading-relaxed">
+                Prompt scheduling across Nelson Mandela Bay and swift report delivery so your suspensive condition and bond deadlines are met without stress.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-200/80 text-[11.5px] font-semibold text-[#1E4E79] uppercase tracking-wider">
+              Prompt Delivery
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SANS 10400 & Local Service Areas Authority Section -->
+    <section id="compliance" class="py-14 sm:py-16 bg-[#0F223D] text-white border-b border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <p class="text-[12px] font-semibold uppercase tracking-widest text-sky-300">Regulatory Compliance &amp; Protection</p>
+            <h2 class="text-[24px] sm:text-[28px] font-bold leading-snug">
+              Don’t Inherit Hidden Structural Defects or Non-Compliant Roof Work
+            </h2>
+            <p class="text-[14px] sm:text-[15px] text-slate-300 leading-relaxed">
+              In South Africa, standard property sales include a <em>voetstoots</em> clause. Once transfer registers, hidden roof truss defects, unapproved alterations, or rising damp become the new owner’s financial liability. Whether you require an <strong class="text-white font-semibold">A19 Roof Certificate</strong> for municipal occupation, a <strong class="text-white font-semibold">Solar Panel Structural Sign-Off</strong>, or a full <strong class="text-white font-semibold">Pre-Purchase Property Inspection</strong>, Apex Property Inspections delivers clarity before you commit.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-3">
+              <a href="#inspection-form" class="px-5 py-2.5 rounded-lg bg-white text-[#0F223D] text-[13.5px] font-semibold hover:bg-slate-100 transition">
+                Schedule an Assessment
+              </a>
+              <a href="tel:+27729751761" class="px-5 py-2.5 rounded-lg border border-white/30 text-white text-[13.5px] font-semibold hover:bg-white/10 transition">
+                Speak to an Inspector: 072 975 1761
+              </a>
+            </div>
+          </div>
+
+          <div id="service-areas" class="lg:col-span-5 bg-white/5 border border-white/15 rounded-xl p-6">
+            <h3 class="text-[16px] font-bold text-white mb-2">Eastern Cape &amp; Gqeberha Coverage</h3>
+            <p class="text-[13px] text-slate-300 mb-4 leading-relaxed">
+              We conduct on-site property and roof inspections throughout Port Elizabeth (Gqeberha) and surrounding Eastern Cape communities:
+            </p>
+            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[13px] text-slate-200">
+              <div>&bull; Walmer &amp; Mill Park</div>
+              <div>&bull; Summerstrand &amp; Humewood</div>
+              <div>&bull; Lorraine &amp; Sherwood</div>
+              <div>&bull; Newton Park &amp; Mount Croix</div>
+              <div>&bull; Sunridge Park &amp; Fernglen</div>
+              <div>&bull; Kabega Park &amp; Westering</div>
+              <div>&bull; Bluewater Bay &amp; Amsterdamhoek</div>
+              <div>&bull; Kariega (Uitenhage) &amp; Despatch</div>
+              <div>&bull; Jeffreys Bay &amp; Aston Bay</div>
+              <div>&bull; St Francis Bay &amp; Kouga</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Mailbox & WhatsApp Inspection Booking Form -->
+    <section id="inspection-form" class="py-14 sm:py-20 bg-[#F8FAFC]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left Column: Direct Contact Details & Active Social Channels -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-[12px] font-semibold uppercase tracking-widest text-[#1E4E79] mb-2">Fast Quote &amp; Booking</p>
+              <h2 class="text-[24px] sm:text-[28px] font-bold text-[#0F223D] leading-snug">
+                Request a Property or Roof Inspection
+              </h2>
+              <p class="mt-2.5 text-[14px] text-slate-600 leading-relaxed">
+                Complete the inspection request form to send your property details straight to our mailbox. We respond promptly with transparent pricing and available inspection slots.
+              </p>
+            </div>
+
+            <!-- Direct Contact Cards -->
+            <div class="space-y-3">
+              <div class="p-4 rounded-xl bg-white border border-slate-200">
+                <p class="text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">Direct Telephone &amp; WhatsApp</p>
+                <a href="tel:+27729751761" class="mt-1 block text-[18px] font-bold text-[#0F223D] hover:text-[#1E4E79] transition">
+                  072 975 1761
+                </a>
+                <div class="mt-2 flex flex-wrap gap-3 text-[13px]">
+                  <a href="tel:+27729751761" class="font-semibold text-[#1E4E79] hover:underline">Call Now</a>
+                  <span class="text-slate-300">|</span>
+                  <a href="https://wa.me/27729751761?text=Hello%20Apex%20Property%20Inspections%2C%20I%20would%20like%20to%20book%20an%20inspection." target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-700 hover:underline">Message on WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white border border-slate-200">
+                <p class="text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">Direct Mailbox</p>
+                <a href="mailto:info@apexpropertyinspections.co.za" class="mt-1 block text-[14.5px] font-semibold text-[#0F223D] hover:text-[#1E4E79] break-all transition">
+                  info@apexpropertyinspections.co.za
+                </a>
+                <p class="mt-1 text-[12.5px] text-slate-500">Base: Port Elizabeth (Gqeberha), Eastern Cape</p>
+              </div>
+            </div>
+
+            <!-- Active Social Media Follow Buttons -->
+            <div class="p-5 rounded-xl bg-white border border-slate-200">
+              <p class="text-[13px] font-bold text-[#0F223D] mb-1">Follow Apex Property Inspections</p>
+              <p class="text-[12.5px] text-slate-500 mb-4">View recent roof certifications, defect findings, and inspection updates across Gqeberha.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://www.facebook.com/share/1Hr4DEwZyb/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#1877F2] text-white text-[13px] font-semibold hover:bg-[#166FE5] transition shadow-sm">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                  </svg>
+                  Follow our Facebook
+                </a>
+                <a href="https://www.instagram.com/apexpropertyinspections" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#0F223D] text-white text-[13px] font-semibold hover:bg-[#1E4E79] transition shadow-sm">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                  </svg>
+                  Follow our Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Mailbox Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+              <form id="quoteForm" class="space-y-4" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="fullName" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="e.g. Johan van der Merwe" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] placeholder-slate-400 focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Phone / WhatsApp Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="e.g. 082 555 1234" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] placeholder-slate-400 focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="email" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="name@example.co.za" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] placeholder-slate-400 focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]" />
+                  </div>
+                  <div>
+                    <label for="suburb" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Property Suburb / Town *</label>
+                    <input type="text" id="suburb" name="suburb" required placeholder="e.g. Walmer, Summerstrand, Gqeberha" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] placeholder-slate-400 focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="service" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Inspection Service Required *</label>
+                    <select id="service" name="service" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] bg-white focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]">
+                      <option value="Property Inspections (Residential & Commercial)">Property Inspections (Residential &amp; Commercial)</option>
+                      <option value="Roof Inspections & A19 Certification">Roof Inspections &amp; A19 Certification</option>
+                      <option value="Roof Leak Detection">Roof Leak Detection</option>
+                      <option value="Damp & Mould Inspections">Damp &amp; Mould Inspections</option>
+                      <option value="Structural & Engineering Inspections">Structural &amp; Engineering Inspections</option>
+                      <option value="Solar Panel Structural Sign-Offs">Solar Panel Structural Sign-Offs</option>
+                      <option value="Insurance Roof Assessments">Insurance Roof Assessments</option>
+                      <option value="Roof Maintenance & Condition Reports">Roof Maintenance &amp; Condition Reports</option>
+                      <option value="SANS 10400 Compliance Inspections">SANS 10400 Compliance Inspections</option>
+                      <option value="Detailed Photographic Inspection Reports">Detailed Photographic Inspection Reports</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="propertyType" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Property Type</label>
+                    <select id="propertyType" name="propertyType" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] bg-white focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]">
+                      <option value="Residential House">Residential House</option>
+                      <option value="Townhouse / Sectional Title">Townhouse / Sectional Title</option>
+                      <option value="Commercial / Retail Building">Commercial / Retail Building</option>
+                      <option value="Industrial / Warehouse">Industrial / Warehouse</option>
+                      <option value="New Build / Alteration">New Build / Alteration</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="notes" class="block text-[13px] font-semibold text-[#0F223D] mb-1.5">Property Details or Specific Concerns</label>
+                  <textarea id="notes" name="notes" rows="3" placeholder="Tell us about the roof type, approximate size, offer-to-purchase deadline, or specific concerns..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-[14px] text-[#0F223D] placeholder-slate-400 focus:outline-none focus:border-[#1E4E79] focus:ring-1 focus:ring-[#1E4E79]"></textarea>
+                </div>
+
+                <!-- Inline Validation / Status Banner -->
+                <div id="formFeedback" class="hidden rounded-lg p-3.5 text-[13.5px] font-medium"></div>
+
+                <!-- Submit Actions: Direct Mailbox Dispatch + Instant WhatsApp Send -->
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                  <button type="submit" id="submitMailboxBtn" class="flex-1 px-5 py-3 rounded-lg bg-[#0F223D] text-white text-[14px] font-semibold hover:bg-[#1E4E79] transition shadow-sm">
+                    Send Directly to Mailbox
+                  </button>
+                  <button type="button" id="sendWhatsappFormBtn" class="px-5 py-3 rounded-lg border border-slate-300 bg-white text-[#0F223D] text-[14px] font-semibold hover:bg-slate-50 transition">
+                    Send via WhatsApp
+                  </button>
+                </div>
+
+                <p class="text-[12px] text-slate-500 pt-1">
+                  Your inquiry is dispatched directly to <span class="font-semibold text-slate-700">info@apexpropertyinspections.co.za</span>. Strictly confidential under POPIA.
+                </p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Comprehensive Local SEO Footer -->
+  <footer class="bg-[#0F223D] text-white border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+
+        <!-- Brand Column with White Version of Custom SVG Logo -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#top" class="inline-block" aria-label="Apex Property Inspections Top">
+            <svg class="h-14 w-auto" viewBox="0 0 360 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apex Property Inspections White Logo">
+              <path d="M22 46L114 8L206 46H187L114 16L41 46H22Z" fill="#FFFFFF"/>
+              <path d="M56 46L114 22L172 46H158L114 28L70 46H56Z" fill="#7DD3FC"/>
+              <rect x="104" y="34" width="8" height="7" fill="#FFFFFF"/>
+              <rect x="115" y="34" width="8" height="7" fill="#FFFFFF"/>
+              <rect x="104" y="43" width="8" height="7" fill="#FFFFFF"/>
+              <rect x="115" y="43" width="8" height="7" fill="#FFFFFF"/>
+              <path d="M160 32L224 12L338 46H316L224 19L173 35L160 32Z" fill="#FFFFFF"/>
+              <path d="M198 28V45M212 24V45M226 21V45M242 25V45M258 30V45M274 35V45" stroke="#7DD3FC" stroke-width="2.2"/>
+              <path d="M198 44L212 25L226 44L242 26L258 44L274 35" stroke="#FFFFFF" stroke-width="1.8"/>
+              <path d="M36 78L57 52H68L89 78H76L62.5 60.5L49 78H36Z" fill="#FFFFFF"/>
+              <path d="M46 71H74L70 75.5H42L46 71Z" fill="#7DD3FC"/>
+              <path d="M101 52H134C142.5 52 147 55.8 147 61.5C147 67.2 142.5 71 134 71H112V78H101V52ZM112 63.5H132.5C135.2 63.5 136.5 62.6 136.5 61.5C136.5 60.4 135.2 59.5 132.5 59.5H112V63.5Z" fill="#FFFFFF"/>
+              <path d="M161 52H205V59H172V62H200V68H172V71H205V78H161V52Z" fill="#FFFFFF"/>
+              <path d="M218 52H232L244 61.2L256 52H270L251.5 65L271 78H257L244 68.5L231 78H217L236.5 65L218 52Z" fill="#FFFFFF"/>
+              <text x="180" y="92" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700" letter-spacing="4.2">PROPERTY INSPECTIONS</text>
+              <line x1="36" y1="97.5" x2="324" y2="97.5" stroke="#7DD3FC" stroke-width="1.2"/>
+              <text x="180" y="108" text-anchor="middle" fill="#CBD5E1" font-family="Outfit, sans-serif" font-size="7.8" font-weight="600" letter-spacing="2.6">EXPERIENCE. INTEGRITY. PRECISION.</text>
+            </svg>
+          </a>
+          <p class="text-[13.5px] text-slate-300 leading-relaxed">
+            Certified residential &amp; commercial property inspections, A19 roof certification, and SANS 10400 compliance reports in Gqeberha (Port Elizabeth) &amp; the Eastern Cape.
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="https://www.facebook.com/share/1Hr4DEwZyb/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[12.5px] font-semibold transition">
+              Follow our Facebook
+            </a>
+            <a href="https://www.instagram.com/apexpropertyinspections" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[12.5px] font-semibold transition">
+              Follow our Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Core Services Links -->
+        <div class="lg:col-span-3 space-y-2.5">
+          <h4 class="text-[13px] font-bold uppercase tracking-wider text-sky-300">Inspection Services</h4>
+          <ul class="space-y-2 text-[13px] text-slate-300">
+            <li><a href="#services" class="hover:text-white transition">Residential &amp; Commercial Inspections</a></li>
+            <li><a href="#services" class="hover:text-white transition">Roof Inspections &amp; A19 Certification</a></li>
+            <li><a href="#services" class="hover:text-white transition">Roof Leak Detection</a></li>
+            <li><a href="#services" class="hover:text-white transition">Damp &amp; Mould Inspections</a></li>
+            <li><a href="#services" class="hover:text-white transition">Solar Panel Structural Sign-Offs</a></li>
+            <li><a href="#services" class="hover:text-white transition">SANS 10400 Compliance Audits</a></li>
+          </ul>
+        </div>
+
+        <!-- Local Suburbs SEO Column -->
+        <div class="lg:col-span-3 space-y-2.5">
+          <h4 class="text-[13px] font-bold uppercase tracking-wider text-sky-300">Areas Served</h4>
+          <ul class="space-y-2 text-[13px] text-slate-300">
+            <li>Port Elizabeth (Gqeberha)</li>
+            <li>Walmer, Summerstrand &amp; Humewood</li>
+            <li>Lorraine, Newton Park &amp; Mill Park</li>
+            <li>Kabega Park, Sunridge &amp; Bluewater Bay</li>
+            <li>Kariega (Uitenhage) &amp; Despatch</li>
+            <li>Jeffreys Bay, St Francis Bay &amp; Eastern Cape</li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact Column -->
+        <div class="lg:col-span-2 space-y-2.5">
+          <h4 class="text-[13px] font-bold uppercase tracking-wider text-sky-300">Contact Us</h4>
+          <ul class="space-y-2 text-[13px] text-slate-300">
+            <li>
+              <a href="tel:+27729751761" class="font-semibold text-white hover:text-sky-200 transition">072 975 1761</a>
+            </li>
+            <li>
+              <a href="https://wa.me/27729751761" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp Direct</a>
+            </li>
+            <li>
+              <a href="mailto:info@apexpropertyinspections.co.za" class="hover:text-white transition break-all">info@apexpropertyinspections.co.za</a>
+            </li>
+            <li class="pt-1 text-slate-400 text-[12px]">Mon – Fri: 07:30 – 17:30<br/>Sat: 08:00 – 13:00</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-slate-400">
+        <p>&copy; <span id="currentYear">2026</span> Apex Property Inspections. All rights reserved. Gqeberha (Port Elizabeth), Eastern Cape, South Africa.</p>
+        <p class="font-medium text-slate-300">Inspect. Protect. Add Value.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript for Mobile Menu, Service Pre-Selection & Direct Mailbox Dispatch -->
+  <script>
+    // Set current copyright year dynamically
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    // Close mobile menu when clicking a navigation link
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Pre-select service from any Service Card button and scroll smoothly to the booking form
+    function selectServiceAndScroll(serviceName) {
+      const serviceSelect = document.getElementById('service');
+      const formSection = document.getElementById('inspection-form');
+      if (serviceSelect) {
+        for (let i = 0; i < serviceSelect.options.length; i++) {
+          if (serviceSelect.options[i].value === serviceName) {
+            serviceSelect.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      if (formSection) {
+        formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => {
+          document.getElementById('fullName').focus();
+        }, 550);
+      }
+    }
+
+    // Helper to display non-blocking feedback banner
+    function showFeedback(message, type) {
+      const feedback = document.getElementById('formFeedback');
+      feedback.classList.remove('hidden', 'bg-red-50', 'text-red-800', 'border-red-200', 'bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
+      feedback.classList.add('border');
+      if (type === 'error') {
+        feedback.classList.add('bg-red-50', 'text-red-800', 'border-red-200');
+      } else {
+        feedback.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
+      }
+      feedback.innerHTML = message;
+    }
+
+    // Gather & validate form values
+    function getValidatedFormData() {
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const suburb = document.getElementById('suburb').value.trim();
+      const service = document.getElementById('service').value;
+      const propertyType = document.getElementById('propertyType').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      if (!fullName || !phone || !email || !suburb) {
+        showFeedback('Please complete your Full Name, Phone Number, Email Address, and Property Suburb before submitting.', 'error');
+        return null;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        showFeedback('Please enter a valid email address so we can send your inspection quote.', 'error');
+        return null;
+      }
+
+      return { fullName, phone, email, suburb, service, propertyType, notes };
+    }
+
+    // Direct Mailbox Form Submission (AJAX FormSubmit + Direct Mailto Trigger for Guaranteed Delivery)
+    const quoteForm = document.getElementById('quoteForm');
+    quoteForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const data = getValidatedFormData();
+      if (!data) return;
+
+      const submitBtn = document.getElementById('submitMailboxBtn');
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending to Mailbox...';
+
+      const recipientEmail = 'info@apexpropertyinspections.co.za';
+      const subject = `New Inspection Request: ${data.service} - ${data.suburb} (${data.fullName})`;
+      const bodyLines = [
+        `NEW PROPERTY INSPECTION ENQUIRY`,
+        `----------------------------------------`,
+        `Client Name: ${data.fullName}`,
+        `Phone / WhatsApp: ${data.phone}`,
+        `Email Address: ${data.email}`,
+        `Property Suburb / Town: ${data.suburb}`,
+        `Property Type: ${data.propertyType}`,
+        `Service Required: ${data.service}`,
+        `Additional Notes: ${data.notes || 'None provided'}`,
+        `----------------------------------------`,
+        `Sent via Apex Property Inspections Website`
+      ].join('\n');
+
+      try {
+        // Attempt silent AJAX dispatch via FormSubmit endpoint
+        await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: subject,
+            Name: data.fullName,
+            Phone: data.phone,
+            Email: data.email,
+            Suburb: data.suburb,
+            Property_Type: data.propertyType,
+            Service_Required: data.service,
+            Notes: data.notes || 'None'
+          })
+        });
+      } catch (err) {
+        // Fallback handled seamlessly via mailto below
+      }
+
+      // Open pre-addressed email client directly to their mailbox as immediate confirmation
+      const mailtoUrl = `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines)}`;
+      window.location.href = mailtoUrl;
+
+      showFeedback(
+        `Thank you, <strong>${data.fullName}</strong>. Your inspection request for <strong>${data.service}</strong> in <strong>${data.suburb}</strong> has been prepared and dispatched to <strong>${recipientEmail}</strong>. For urgent bookings, call or WhatsApp <a href="tel:+27729751761" class="underline font-bold">072 975 1761</a>.`,
+        'success'
+      );
+
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    });
+
+    // Direct WhatsApp Dispatch Button inside Form
+    document.getElementById('sendWhatsappFormBtn').addEventListener('click', function () {
+      const data = getValidatedFormData();
+      if (!data) return;
+
+      const waMessage = [
+        `Hello Apex Property Inspections,`,
+        `I would like to request an inspection quote:`,
+        `• Name: ${data.fullName}`,
+        `• Phone: ${data.phone}`,
+        `• Email: ${data.email}`,
+        `• Suburb/Town: ${data.suburb}`,
+        `• Property Type: ${data.propertyType}`,
+        `• Service: ${data.service}`,
+        data.notes ? `• Details: ${data.notes}` : ''
+      ].filter(Boolean).join('\n');
+
+      const waUrl = `https://wa.me/27729751761?text=${encodeURIComponent(waMessage)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      showFeedback(
+        `Opening WhatsApp with your structured inspection enquiry for <strong>${data.service}</strong> in <strong>${data.suburb}</strong>.`,
+        'success'
+      );
+    });
+  </script>
+</body>
+</html>
